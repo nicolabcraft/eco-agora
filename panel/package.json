@@ -18,22 +18,22 @@
     "locales:check": "node scripts/check-locales.mjs"
   },
   "dependencies": {
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "echarts": "^6.1.0",
     "jquery": "^4.1.0",
     "pinia": "^4.1.0",
     "three": "^0.144.0",
-    "vue": "^3.5.45",
+    "vue": "^3.5.47",
     "vue-router": "^4.5.0"
   },
   "devDependencies": {
     "@types/jquery": "^4.0.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/three": "^0.144.0",
-    "@vitejs/plugin-vue": "^6.0.11",
-    "sharp": "^0.35.4",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "sharp": "^0.35.6",
     "typescript": "~5.7.3",
     "vite": "^6.1.0",
-    "vue-tsc": "^3.3.14"
+    "vue-tsc": "^3.4.0"
   }
 }
